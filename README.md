@@ -6,36 +6,27 @@
 
 | Total Problems | Topics |
 |---|---|
-| 2 | 3 |
+| 1 | 2 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [brute force](#brute-force) (1)
-- [implementation](#implementation) (2)
-- [strings](#strings) (2)
+- [implementation](#implementation) (1)
+- [strings](#strings) (1)
 
 ---
-
-### brute force
-
-| # | Problem | Difficulty | Solution |
-|---|---------|------------|----------|
-| 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [Java 21](https://github.com/shijithajenifer/CODEFORCES-SOLUTIONS/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.java) |
 
 ### implementation
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
-| 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [Java 21](https://github.com/shijithajenifer/CODEFORCES-SOLUTIONS/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.java) |
 | 281A | [Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | [Java 21](https://github.com/shijithajenifer/CODEFORCES-SOLUTIONS/blob/HEAD/281/A%20-%20Word%20Capitalization/solution.java) |
 
 ### strings
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
-| 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [Java 21](https://github.com/shijithajenifer/CODEFORCES-SOLUTIONS/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.java) |
 | 281A | [Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | [Java 21](https://github.com/shijithajenifer/CODEFORCES-SOLUTIONS/blob/HEAD/281/A%20-%20Word%20Capitalization/solution.java) |
 
 ---
