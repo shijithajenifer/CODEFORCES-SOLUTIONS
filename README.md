@@ -6,28 +6,62 @@
 
 | Total Problems | Topics |
 |---|---|
-| 1 | 2 |
+| 5 | 6 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [implementation](#implementation) (1)
-- [strings](#strings) (1)
+- [brute force](#brute-force) (2)
+- [greedy](#greedy) (1)
+- [implementation](#implementation) (3)
+- [math](#math) (1)
+- [sortings](#sortings) (1)
+- [strings](#strings) (4)
 
 ---
+
+### brute force
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [Java 21](https://github.com/shijithajenifer/CODEFORCES-SOLUTIONS/blob/HEAD/4/A%20-%20Watermelon/solution.java) |
+| 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [Java 21](https://github.com/shijithajenifer/CODEFORCES-SOLUTIONS/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.java) |
+
+### greedy
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Java 21](https://github.com/shijithajenifer/CODEFORCES-SOLUTIONS/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.java) |
 
 ### implementation
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [Java 21](https://github.com/shijithajenifer/CODEFORCES-SOLUTIONS/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.java) |
 | 281A | [Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | [Java 21](https://github.com/shijithajenifer/CODEFORCES-SOLUTIONS/blob/HEAD/281/A%20-%20Word%20Capitalization/solution.java) |
+| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Java 21](https://github.com/shijithajenifer/CODEFORCES-SOLUTIONS/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.java) |
+
+### math
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [Java 21](https://github.com/shijithajenifer/CODEFORCES-SOLUTIONS/blob/HEAD/4/A%20-%20Watermelon/solution.java) |
+
+### sortings
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Java 21](https://github.com/shijithajenifer/CODEFORCES-SOLUTIONS/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.java) |
 
 ### strings
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 71A | [Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | [Java 21](https://github.com/shijithajenifer/CODEFORCES-SOLUTIONS/blob/HEAD/71/A%20-%20Way%20Too%20Long%20Words/solution.java) |
+| 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [Java 21](https://github.com/shijithajenifer/CODEFORCES-SOLUTIONS/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.java) |
 | 281A | [Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | [Java 21](https://github.com/shijithajenifer/CODEFORCES-SOLUTIONS/blob/HEAD/281/A%20-%20Word%20Capitalization/solution.java) |
+| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Java 21](https://github.com/shijithajenifer/CODEFORCES-SOLUTIONS/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.java) |
 
 ---
 
